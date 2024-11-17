@@ -1,4 +1,3 @@
-## # Arduino command codes:
 1. goForward():
 - Code - 0
 - Parameters - 1 (motors speed)
