@@ -41,10 +41,10 @@
 
 ***
 
-7. nullptr:
+7. backward():
 - Code - 6
-- Parameters - 0
-- Description: reserved
+- Parameters - 1 (speed)
+- Description: backward
 
 ***
 
